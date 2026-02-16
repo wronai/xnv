@@ -1,3 +1,15 @@
+## [0.1.2] - 2026-02-16
+
+### Summary
+
+feat(build): code relationship mapping
+
+### Other
+
+- build: update Makefile
+- update xnv/__init__.py
+
+
 ## [0.1.1] - 2026-02-16
 
 ### Summary
